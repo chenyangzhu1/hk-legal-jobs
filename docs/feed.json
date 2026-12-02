@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ranAt": "2026-12-01T12:14:15.872Z",
+    "ranAt": "2026-12-02T18:30:42.564Z",
     "complete": false,
     "sources": {
       "jobsdb": "failed: https://hk.jobsdb.com/api/jobsearch/v5/search?siteKey=HK-Main&keywords=trainee+solicitor&pageSize=100&page=1 返回 HTTP 403 Forbidden",
@@ -19,13 +19,81 @@
       "linkedin": "LinkedIn"
     },
     "descriptions": {
-      "fetched": 3,
+      "fetched": 4,
       "skipped": 0,
       "failed": 0,
       "blocked": []
     }
   },
   "jobs": [
+    {
+      "id": "linkedin:4495679648",
+      "source": "linkedin",
+      "tracks": [
+        "trainee"
+      ],
+      "title": "Trainee Solicitor (2026) (Commercial Litigation)",
+      "company": "Patrick Chu, Conti Wong Lawyers LLP",
+      "location": "Hong Kong, Hong Kong SAR",
+      "salary": null,
+      "postedAt": "2026-12-02",
+      "firstSeenAt": "2026-12-02T18:30:42.564Z",
+      "url": "https://hk.linkedin.com/jobs/view/trainee-solicitor-2026-commercial-litigation-at-patrick-chu-conti-wong-lawyers-llp-4495679648",
+      "excerpt": "The role involves supporting solicitors across a broad range of commercial litigation and dispute resolution matters, including legal research and drafting, preparation for court proceedings, mediations and arbitrations, management of evidence and case files, liaison with clients, counsel and courts…",
+      "description": "The role involves supporting solicitors across a broad range of commercial litigation and dispute resolution matters, including legal research and drafting, preparation for court proceedings, mediations and arbitrations, management of evidence and case files, liaison with clients, counsel and courts, and general legal and administrative support to the team.\n\nRequirements:\n\n- PCLL graduate or law degree holder required.\n- Relevant experience in law firm preferred.\n- Good organization skills, hardworking, attention to detail.\n- Good command of written and spoken English and Chinese, including Cantonese and Mandarin.\n- Immediate availability will be an advantage.\n\nPlease send us with full resume with current and expected salary by email at recruitment@pclawyers.com.hk.\nAll applications will be treated in strict confidence. Personal data collected will be used for recruitment purposes only.",
+      "stillListed": true
+    },
+    {
+      "id": "linkedin:4496912638",
+      "source": "linkedin",
+      "tracks": [
+        "paralegal"
+      ],
+      "title": "Derivatives/Banking paralegal - International Law Firm",
+      "company": "Seamless Recruit",
+      "location": "Hong Kong, Hong Kong SAR",
+      "salary": null,
+      "postedAt": "2026-12-02",
+      "firstSeenAt": "2026-12-02T18:30:42.564Z",
+      "url": "https://hk.linkedin.com/jobs/view/derivatives-banking-paralegal-international-law-firm-at-seamless-recruit-4496912638",
+      "excerpt": "A leading International Law Firm is currently seeking a detail minded paralegal to join their finance team in response to the growing deals. Key responsibilities: - Working alongside a team of highly experienced Lawyers and Partners provide legal and administrative support to the Finance Team - Unde…",
+      "description": "A leading International Law Firm is currently seeking a detail minded paralegal to join their finance team in response to the growing deals.\n\nKey responsibilities:\n\n- Working alongside a team of highly experienced Lawyers and Partners provide legal and administrative support to the Finance Team\n- Under the supervision of attorneys, coordinate, organize, prepare, and interpret legal documents, build, and maintain relevant databases and files\n- Conduct due diligence investigation and legal research\n- Assist in drafting of general correspondence and legal and transactional documents\n- Liaise with internal and external stakeholders\n- Assist in ad-hoc assignments\n\nJob requirements:\n\n- LLB\n- 1+ years of experience as Derivatives/ Finance paralegal\n- Fluent in Chinese and English\n- Must be willing to go on frequent business trips\n\nIf you are interested in this position, please send your updated CV to aloris@seamlessrecruit.com Thank you!",
+      "stillListed": true
+    },
+    {
+      "id": "linkedin:4497270436",
+      "source": "linkedin",
+      "tracks": [
+        "paralegal"
+      ],
+      "title": "Corporate Services Manager (Paralegal background)",
+      "company": "KOS International Talent Group",
+      "location": "Hong Kong, Hong Kong SAR",
+      "salary": null,
+      "postedAt": "2026-12-02",
+      "firstSeenAt": "2026-12-02T18:30:42.564Z",
+      "url": "https://hk.linkedin.com/jobs/view/corporate-services-manager-paralegal-background-at-kos-international-talent-group-4497270436",
+      "excerpt": "About Our Client We are representing a listed company. Due to the succession planning, they are looking for a Corporate Services Manager to support senior management across legal administration, office operations, and executive support functions. This is a hands-on role requiring the ability to mana…",
+      "description": "About Our Client\nWe are representing a listed company. Due to the succession planning, they are looking for a Corporate Services Manager to support senior management across legal administration, office operations, and executive support functions. This is a hands-on role requiring the ability to manage multiple priorities while maintaining a high level of confidentiality, professionalism, and accuracy.\n\nAbout the Role\n\n- Assist in the preparation, review, administration, and maintenance of contracts, agreements, corporate documents, and legal records.\n- Coordinate with legal team, regulatory bodies, and professional advisers on legal and corporate matters.\n- Support corporate governance and compliance activities, ensuring proper documentation and adherence to internal policies and regulatory requirements.\n- Prepare meeting materials, reports, presentations, correspondence, and management papers for senior executives.\n- Draft business reports, minutes, and official communications in both English and Chinese.\n- Oversee day-to-day office administration, facilities management, vendor coordination, and office operations.\n- Coordinate company events, management meetings, and special projects as required.\n- Maintain effective relationships with internal and external stakeholders and act as a key point of contact for corporate matters.\n- Handle confidential information with professionalism and discretion.\n- Support process improvements and ensure smooth delivery of corporate services across the organization.\n- Undertake ad hoc assignments and projects as assigned by management.\n\nThe Successful Candidate\n\n- Bachelor's degree in Law, Legal Studies, Business Administration, Corporate Governance, or a related discipline.\n- Minimum 5 years of relevant experience in paralegal and legal administration\n- Strong understanding of legal documentation, corporate governance, and compliance processes.\n- Excellent command of written and spoken English is essential.\n- Strong written Chinese skills with the ability to draft formal business correspondence and reports.\n- Highly proficient in Microsoft Office applications including Word, Excel, and PowerPoint.\n- Detail-minded, resourceful, and able to work independently in a fast-paced environment.\n- Excellent organizational, communication, and stakeholder management skills.\n- Candidate with less experience would be considered as Assistant Manager.\n\nClick \"Apply Now\" to apply for this position or call Kobe Lo at +852 3180 4948 for a confidential discussion. All information collected will be kept in strict confidence and will be used for recruitment purpose only.",
+      "stillListed": true
+    },
+    {
+      "id": "linkedin:4497629592",
+      "source": "linkedin",
+      "tracks": [
+        "paralegal"
+      ],
+      "title": "Paralegal",
+      "company": "Kennedys",
+      "location": "Quarry Bay, Hong Kong SAR",
+      "salary": null,
+      "postedAt": "2026-12-02",
+      "firstSeenAt": "2026-12-02T18:30:42.564Z",
+      "url": "https://hk.linkedin.com/jobs/view/paralegal-at-kennedys-4497629592",
+      "excerpt": "ROLE Kennedys is looking for a Paralegal to join our Liability Defence Team in Hong Kong. This is an exciting opportunity to join a growing, dynamic and global law firm. TEAM The Kennedys office in Hong Kong was established in 2000 and has now grown to 11 partners and over 30 lawyers, many of whom a…",
+      "description": "ROLE\n\nKennedys is looking for a Paralegal to join our Liability Defence Team in Hong Kong. This is an exciting opportunity to join a growing, dynamic and global law firm.\n\nTEAM\n\nThe Kennedys office in Hong Kong was established in 2000 and has now grown to 11 partners and over 30 lawyers, many of whom are multi-lingual. As one of the leading international firms in Hong Kong, our core practice areas include insurance and reinsurance, corporate insurance, corporate and commercial, litigation and dispute resolution, financial services and corporate regulatory and compliance, information technology, cyber and data privacy, healthcare including medical negligence, and casualty.\n\nKennedys dedicated Liability Defence Team is consistently recognised as amongst the best in Hong Kong. We handle a wide range of claims from minor slip and fall casualty accidents to high-profile complex catastrophic accidents, as well as motor and property damage claims. Our clients include some of the largest insurers in the world and major employers in Hong Kong.\n\nWORK\n\n- Providing support to the team in handling liability claims and Court proceedings including employees' compensation, public liability, motor and property damage.\n- Assisting the team in handling complex cases involving catastrophic injuries, causation issues and novel duty of care arguments.\n- Drafting Court documents and correspondences with various parties.\n\nRequired Experience\n\n- A Diploma in Legal Studies or a law degree.\n- At least 3 years' experience in personal injury and employees' compensation claims (preferably for defendants), able to work independently with minimal supervision.\n- Experienced in procedural rules and insurance matters and have the ability to manage fast-moving complex cases.\n- Excellent command of English and Chinese (spoken and written) and strong interpersonal skills.\n- Adept at working within a team in a high paced environment.\n\nPlease let us know if you require any additional support or adjustments to be made in order to submit your application to Kennedys.",
+      "stillListed": true
+    },
     {
       "id": "linkedin:4496269690",
       "source": "linkedin",
@@ -41,7 +109,25 @@
       "url": "https://hk.linkedin.com/jobs/view/paralegal-at-sh-wong-co-4496269690",
       "excerpt": "What You’ll Do - Draft and refine documents for US IPOs and listing compliance. - Perform deep-dive legal and company research to support deal execution. - Manage due diligence workflows and verification processes. - Coordinate effectively with auditors, clients, and global stakeholders. What We’re …",
       "description": "What You’ll Do\n\n- Draft and refine documents for US IPOs and listing compliance.\n- Perform deep-dive legal and company research to support deal execution.\n- Manage due diligence workflows and verification processes.\n- Coordinate effectively with auditors, clients, and global stakeholders.\n\nWhat We’re Looking For\n\n- 0-3 years of experience, ideally within a bank, financial or legal entity.\n- Language Mastery: Professional-level English (written/spoken) and fluent Mandarin.\n- Reliability: A high level of responsibility and the ability to manage project timelines across multiple time zones.\n- Interpersonal Excellence: Able to build rapport with diverse stakeholders and clients.\n\nWhat We Offer\n\n- Flexible Working Hours: We focus on results rather than \"clock-in\" times. Enjoy the autonomy to shift your hours to accommodate global deal requirements.\n- Global Exposure: Gain direct experience in the US capital markets.",
-      "stillListed": true
+      "stillListed": false
+    },
+    {
+      "id": "linkedin:4444378192",
+      "source": "linkedin",
+      "tracks": [
+        "paralegal"
+      ],
+      "title": "IP Paralegal",
+      "company": "Simmons & Simmons",
+      "location": "Hong Kong SAR",
+      "salary": null,
+      "postedAt": "2026-12-01",
+      "firstSeenAt": "2026-10-12T15:53:34.866Z",
+      "url": "https://hk.linkedin.com/jobs/view/ip-paralegal-at-simmons-simmons-4444378192",
+      "excerpt": "Main purpose of the role: To support the IP team on Hong Kong and China trade mark matters, and assist with international trade mark portfolio management Main duties and responsibilities: - Prepare and file documents for Hong Kong trade mark applications, registrations and related proceedings - Main…",
+      "description": "Main purpose of the role:\n\nTo support the IP team on Hong Kong and China trade mark matters, and assist with international trade mark portfolio management\n\nMain duties and responsibilities:\n\n- Prepare and file documents for Hong Kong trade mark applications, registrations and related proceedings\n- Maintain trade mark portfolios, including docketing, record updates and deadline monitoring\n- Liaise with clients, overseas associates and trade mark offices\n- Draft reports on office actions and assist with responses and submissions\n- Conduct trade mark clearance searches and prepare search reports\n- Conduct trade mark, company and online research\n- Support trade mark prosecution, portfolio management and related projects across multiple jurisdictions\n- Assist with investigations into potential trade mark infringements and preparation of cease-and-desist letters\n- Prepare fee estimates, portfolio summaries and status reports\n- Undertake other duties as assigned by fee earners\n\nPerson Specifications:\n\nEducation / Qualifications / Experience:\n\n- Post-secondary education; diploma or degree preferred\n- 3 to 4 years of trade mark experience\n- Experience handling national trade mark and Madrid Protocol matters\n- Exposure to regional or international trade mark portfolio management\n- Knowledge of registered designs and patent formalities is an advantage\n- Excellent written and spoken English and Cantonese and/or Mandarin\n\nKnowledge and Technical Skills:\n\n- Good understanding of trade mark prosecution and portfolio management\n- Familiarity with Hong Kong and regional trade mark practice and WIPO Madrid System procedures\n- Strong drafting, research and communication skills\n- Strong analytical and problem-solving abilities\n- Proficient in Microsoft Office and legal technology platforms; familiarity with AI tools is an advantage\n- Strong attention to detail and accuracy\n\nGeneral Skills:\n\n- Ability to work independently and meet deadlines\n- Strong organisational and prioritisation skills\n- Team-oriented with a collaborative approach\n- Strong client-service and interpersonal skills\n- Adaptable, reliable and proactive\n- Detail-oriented with good judgement and professionalism",
+      "stillListed": true,
+      "suppressNew": true
     },
     {
       "id": "linkedin:4494299748",
@@ -336,24 +422,6 @@
       "url": "https://hk.jobsdb.com/job/94971796",
       "excerpt": "Assistant Solicitor (Civil and Criminal litigation) (0-5 PQE) Experience in handling personal injuries, employees’ compensation, criminal...",
       "description": null,
-      "stillListed": true,
-      "suppressNew": true
-    },
-    {
-      "id": "linkedin:4444378192",
-      "source": "linkedin",
-      "tracks": [
-        "paralegal"
-      ],
-      "title": "IP Paralegal",
-      "company": "Simmons & Simmons",
-      "location": "Hong Kong SAR",
-      "salary": null,
-      "postedAt": "2026-11-09",
-      "firstSeenAt": "2026-10-12T15:53:34.866Z",
-      "url": "https://hk.linkedin.com/jobs/view/ip-paralegal-at-simmons-simmons-4444378192",
-      "excerpt": "Main purpose of the role: To support the IP team on Hong Kong and China trade mark matters, and assist with international trade mark portfolio management Main duties and responsibilities: - Prepare and file documents for Hong Kong trade mark applications, registrations and related proceedings - Main…",
-      "description": "Main purpose of the role:\n\nTo support the IP team on Hong Kong and China trade mark matters, and assist with international trade mark portfolio management\n\nMain duties and responsibilities:\n\n- Prepare and file documents for Hong Kong trade mark applications, registrations and related proceedings\n- Maintain trade mark portfolios, including docketing, record updates and deadline monitoring\n- Liaise with clients, overseas associates and trade mark offices\n- Draft reports on office actions and assist with responses and submissions\n- Conduct trade mark clearance searches and prepare search reports\n- Conduct trade mark, company and online research\n- Support trade mark prosecution, portfolio management and related projects across multiple jurisdictions\n- Assist with investigations into potential trade mark infringements and preparation of cease-and-desist letters\n- Prepare fee estimates, portfolio summaries and status reports\n- Undertake other duties as assigned by fee earners\n\nPerson Specifications:\n\nEducation / Qualifications / Experience:\n\n- Post-secondary education; diploma or degree preferred\n- 3 to 4 years of trade mark experience\n- Experience handling national trade mark and Madrid Protocol matters\n- Exposure to regional or international trade mark portfolio management\n- Knowledge of registered designs and patent formalities is an advantage\n- Excellent written and spoken English and Cantonese and/or Mandarin\n\nKnowledge and Technical Skills:\n\n- Good understanding of trade mark prosecution and portfolio management\n- Familiarity with Hong Kong and regional trade mark practice and WIPO Madrid System procedures\n- Strong drafting, research and communication skills\n- Strong analytical and problem-solving abilities\n- Proficient in Microsoft Office and legal technology platforms; familiarity with AI tools is an advantage\n- Strong attention to detail and accuracy\n\nGeneral Skills:\n\n- Ability to work independently and meet deadlines\n- Strong organisational and prioritisation skills\n- Team-oriented with a collaborative approach\n- Strong client-service and interpersonal skills\n- Adaptable, reliable and proactive\n- Detail-oriented with good judgement and professionalism",
       "stillListed": true,
       "suppressNew": true
     },
