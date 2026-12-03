@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ranAt": "2026-12-02T18:30:42.564Z",
+    "ranAt": "2026-12-03T22:18:59.118Z",
     "complete": false,
     "sources": {
       "jobsdb": "failed: https://hk.jobsdb.com/api/jobsearch/v5/search?siteKey=HK-Main&keywords=trainee+solicitor&pageSize=100&page=1 返回 HTTP 403 Forbidden",
@@ -19,13 +19,30 @@
       "linkedin": "LinkedIn"
     },
     "descriptions": {
-      "fetched": 4,
+      "fetched": 1,
       "skipped": 0,
       "failed": 0,
       "blocked": []
     }
   },
   "jobs": [
+    {
+      "id": "linkedin:4482048031",
+      "source": "linkedin",
+      "tracks": [
+        "paralegal"
+      ],
+      "title": "Paralegal, Finance",
+      "company": "Stephenson Harwood LLP",
+      "location": "Hong Kong SAR",
+      "salary": null,
+      "postedAt": "2026-12-03",
+      "firstSeenAt": "2026-10-22T01:52:47.792Z",
+      "url": "https://hk.linkedin.com/jobs/view/paralegal-finance-at-stephenson-harwood-llp-4482048031",
+      "excerpt": "What We Will Offer We will offer you a place where you can be yourself and where there are no limits on what you can achieve. With us, you can take ownership of your career and have honest conversations throughout. You would join an ambitious firm with a clear strategy for profitable growth where yo…",
+      "description": "What We Will Offer\n\nWe will offer you a place where you can be yourself and where there are no limits on what you can achieve. With us, you can take ownership of your career and have honest conversations throughout. You would join an ambitious firm with a clear strategy for profitable growth where you can gain early responsibility and early involvement in growing the business. Here you can expect a competitive and fair reward as well as recognition based on all round performance. This forms part of our internal promise to you, The Deal, between the firm and its employees.\n\nYou can expect\n\n- A competitive salary and a host of family friendly policies\n- Life assurance, private health and dental care for you\n- We support the causes you care about, by giving you one day per year off to volunteer with any charity that you are involved with outside of work.\n- A wellbeing strategy that focuses on preventative measures to maintain overall health, and tools and support for when our people experience physical or mental difficulties. The strategy focuses on four pillars: physical, emotional, financial and social aspects.\n- We are an equal opportunity organisation, committed to having a diverse workforce. We do not discriminate on the basis of age, sex, race, disability, sexual orientation, culture, or any other protected characteristic. We aim to create a culture where everyone can be themselves and is valued for their strengths and unique perspectives\n\nTeam Structure\n\nThe Debt Finance team currently consists of 3 Partners and 9 other fee earners, including 7 Associates and 2 Trainees.\n\nThe team focuses on Financial Regulatory, General Banking and Securitisation, advising clients on a wide range of financing transactions and regulatory matters. Supported by a strong associate and trainee cohort, the team works closely with other practice groups to deliver practical and commercially focused solutions across a variety of sectors.\n\nMain Responsibilities\n\n- Supporting the Finance team on a broad range of transactions and matters across the practice.\n- Preparing engagement letters and undertaking related client onboarding and matter inception tasks.\n- Managing and coordinating conditions precedent (CP) documentation and assisting with the satisfaction of CP requirements.\n- Preparing execution versions of documents and organising transaction bibles.\n- Preparing and filing company registration documents and other statutory filings.\n- Preparing and filing regulatory submissions with regulators such as the Securities and Futures Commission (SFC).\n- Assisting with transaction management, including liaising with clients, counterparties, external advisers and internal teams to progress matters.\n- Performing legal and factual research and preparing reports, summaries and other supporting documents.\n- Assisting in drafting corporate authorities, conducting company searches, regulatory searches and other due diligence tasks as required.\n- Providing administrative and project support to fee earners and other transactional teams on an ad hoc basis as required.\n\nAttributes/Skills Required\n\n- Strong organisational skills and excellent attention to detail.\n- Strong written and verbal communication skills.\n- Ability to work independently while also contributing positively as part of a team.\n- Proactive approach to problem-solving and willingness to take ownership of tasks.\n- Good project management and transaction coordination skills.\n- Competent in Microsoft Office applications, particularly Word, Excel and Outlook.\n- Ability to handle confidential information with professionalism and discretion.\n- An interest in finance law and developing technical knowledge across Financial Regulatory, General Banking and Securitisation.\n\nThis job description is indicative only and does not represent an exhaustive list of responsibilities. The firm reserves the right to alter or change the responsibilities at any time, in line with the firm’s strategy and business needs.\n…",
+      "stillListed": true
+    },
     {
       "id": "linkedin:4495679648",
       "source": "linkedin",
@@ -58,7 +75,7 @@
       "url": "https://hk.linkedin.com/jobs/view/derivatives-banking-paralegal-international-law-firm-at-seamless-recruit-4496912638",
       "excerpt": "A leading International Law Firm is currently seeking a detail minded paralegal to join their finance team in response to the growing deals. Key responsibilities: - Working alongside a team of highly experienced Lawyers and Partners provide legal and administrative support to the Finance Team - Unde…",
       "description": "A leading International Law Firm is currently seeking a detail minded paralegal to join their finance team in response to the growing deals.\n\nKey responsibilities:\n\n- Working alongside a team of highly experienced Lawyers and Partners provide legal and administrative support to the Finance Team\n- Under the supervision of attorneys, coordinate, organize, prepare, and interpret legal documents, build, and maintain relevant databases and files\n- Conduct due diligence investigation and legal research\n- Assist in drafting of general correspondence and legal and transactional documents\n- Liaise with internal and external stakeholders\n- Assist in ad-hoc assignments\n\nJob requirements:\n\n- LLB\n- 1+ years of experience as Derivatives/ Finance paralegal\n- Fluent in Chinese and English\n- Must be willing to go on frequent business trips\n\nIf you are interested in this position, please send your updated CV to aloris@seamlessrecruit.com Thank you!",
-      "stillListed": true
+      "stillListed": false
     },
     {
       "id": "linkedin:4497270436",
@@ -287,6 +304,23 @@
       "stillListed": false
     },
     {
+      "id": "linkedin:4466192606",
+      "source": "linkedin",
+      "tracks": [
+        "paralegal"
+      ],
+      "title": "Paralegal - Compliance (6-Month Contract)",
+      "company": "Millennium",
+      "location": "Hong Kong, Hong Kong SAR",
+      "salary": null,
+      "postedAt": "2026-11-18",
+      "firstSeenAt": "2026-12-03T22:18:59.118Z",
+      "url": "https://hk.linkedin.com/jobs/view/paralegal-compliance-6-month-contract-at-millennium-4466192606",
+      "excerpt": "About Millennium Millennium is a global, diversified alternative investment firm, founded in 1989. Defined by evolution, innovation and focus, Millennium’s mission is to deliver results for our investors. Our people are empowered with both independence and support: the autonomy to pursue ideas with …",
+      "description": "About Millennium\n\nMillennium is a global, diversified alternative investment firm, founded in 1989. Defined by evolution, innovation and focus, Millennium’s mission is to deliver results for our investors.\n\nOur people are empowered with both independence and support: the autonomy to pursue ideas with conviction and the backing of a global network committed to collaboration, disciplined risk management and continuous learning. With opportunities to deepen expertise and accelerate development, talent at Millennium is equipped to adapt, evolve and build lasting impact over time. Discover how transformative growth accelerates impact.\n\nMeet the Team\n\nThe Compliance Department at Millennium develops, implements, and enforces the Firm’s compliance program, including policies, procedures, processes, systems, controls, surveillance, testing, and reporting. The team works to help prevent and detect violations of applicable laws, rules, regulatory requirements, and Firm policies.\n\nWhat You'll Do\n\n- Support daily compliance activities and projects, including pre-onboarding calls, first-day compliance induction training, and ad hoc training.\n- Help deliver employee compliance training and promote a strong compliance culture across the business.\n- Support regulatory filings and notifications, licensing matters, and responses to inquiries from regulators and external counterparties.\n- Prepare initial drafts of compliance documentation, including SFC license application forms for licensed representatives.\n- Collect and review data for compliance reporting, including outside-interest reports, personal-account reconciliation reports, and management metrics.\n- Maintain continuous professional training records for Hong Kong licensed representatives.\n- Maintain compliance registers, logs, attestations, and records related to breaches, incidents, training, and policy acknowledgements.\n- Coordinate internal and external meetings and conference calls; liaise with business stakeholders on compliance matters and support additional tasks as assigned.\n\nWhat You Bring\n\n- Bachelor’s degree in Finance, Economics, or a related field preferred, with a strong academic record.\n- 2–5 years of relevant experience in the financial services industry or at a law firm.\n- Proficiency in Microsoft 365 applications, including Outlook, Word, Excel, and PowerPoint.\n- Sound judgment and discretion when handling confidential information.\n- Strong organizational skills and the ability to manage competing priorities effectively.\n- Exceptional attention to detail, with strong written and verbal communication skills.\n- Ability to work independently and effectively with colleagues at all levels of the organization.\n- Fluency in English; Chinese language skills are preferred.",
+      "stillListed": true
+    },
+    {
       "id": "linkedin:4491453877",
       "source": "linkedin",
       "tracks": [
@@ -389,23 +423,6 @@
       "description": "MAJOR RESPONSIBILITIES/TASKS (Duties include but are not limited to the following):\n\nBased in Hong Kong, the successful candidate will be part of Christie's Asia Pacific Legal team and report to the Vice President, Deputy General Counsel, APAC.\n\n- Conduct legal research into various topics concerning art law, art finance, general commercial issues and compliance topics such as data privacy, AML, sanctions and labour law.\n- Draft non-disclosure agreements, demand letters to debtors and other commercial contracts based on global templates.\n- Support copyright clearance and other related intellectual property matters such as tackling online infringement.\n- Liaise with artist representative associations and other colleagues in the relevant departments.\n- Assist with translations and template management.\n\nQUALIFICATION REQUIREMENTS:\n\n- Final or penultimate year student or graduate from LLB or other LLB dual degree.\n- Prior experience in in-house legal teams, barristers’ chambers or law firms is preferred.\n- Diligent and reliable, with high integrity and a strong commitment to professional ethics and confidentiality.\n- Team player and ability to work independently.\n- Highly flexible and adaptive to rapid changes in the working environment.\n- Ability to work under pressure and meet deadlines.\n- Excellent interpersonal skills and organizational skills.\n- Detail-oriented and self-motivated.\n- Excellent command of both spoken and written English, Cantonese and Mandarin.\n- Proficiency in Microsoft Office (Word, Outlook, Excel, PowerPoint and Chinese Word Processing are pre-requisites).\n\nClosing Date\n\n31 January 2027\n\nSalary Range\n\nHKD20,000 to 22,000 per month",
       "stillListed": true,
       "suppressNew": true
-    },
-    {
-      "id": "linkedin:4482048031",
-      "source": "linkedin",
-      "tracks": [
-        "paralegal"
-      ],
-      "title": "Paralegal, Finance",
-      "company": "Stephenson Harwood LLP",
-      "location": "Hong Kong SAR",
-      "salary": null,
-      "postedAt": "2026-11-11",
-      "firstSeenAt": "2026-10-22T01:52:47.792Z",
-      "url": "https://hk.linkedin.com/jobs/view/paralegal-finance-at-stephenson-harwood-llp-4482048031",
-      "excerpt": "What We Will Offer We will offer you a place where you can be yourself and where there are no limits on what you can achieve. With us, you can take ownership of your career and have honest conversations throughout. You would join an ambitious firm with a clear strategy for profitable growth where yo…",
-      "description": "What We Will Offer\n\nWe will offer you a place where you can be yourself and where there are no limits on what you can achieve. With us, you can take ownership of your career and have honest conversations throughout. You would join an ambitious firm with a clear strategy for profitable growth where you can gain early responsibility and early involvement in growing the business. Here you can expect a competitive and fair reward as well as recognition based on all round performance. This forms part of our internal promise to you, The Deal, between the firm and its employees.\n\nYou can expect\n\n- A competitive salary and a host of family friendly policies\n- Life assurance, private health and dental care for you\n- We support the causes you care about, by giving you one day per year off to volunteer with any charity that you are involved with outside of work.\n- A wellbeing strategy that focuses on preventative measures to maintain overall health, and tools and support for when our people experience physical or mental difficulties. The strategy focuses on four pillars: physical, emotional, financial and social aspects.\n- We are an equal opportunity organisation, committed to having a diverse workforce. We do not discriminate on the basis of age, sex, race, disability, sexual orientation, culture, or any other protected characteristic. We aim to create a culture where everyone can be themselves and is valued for their strengths and unique perspectives\n\nTeam Structure\n\nThe Debt Finance team currently consists of 3 Partners and 9 other fee earners, including 7 Associates and 2 Trainees.\n\nThe team focuses on Financial Regulatory, General Banking and Securitisation, advising clients on a wide range of financing transactions and regulatory matters. Supported by a strong associate and trainee cohort, the team works closely with other practice groups to deliver practical and commercially focused solutions across a variety of sectors.\n\nMain Responsibilities\n\n- Supporting the Finance team on a broad range of transactions and matters across the practice.\n- Preparing engagement letters and undertaking related client onboarding and matter inception tasks.\n- Managing and coordinating conditions precedent (CP) documentation and assisting with the satisfaction of CP requirements.\n- Preparing execution versions of documents and organising transaction bibles.\n- Preparing and filing company registration documents and other statutory filings.\n- Preparing and filing regulatory submissions with regulators such as the Securities and Futures Commission (SFC).\n- Assisting with transaction management, including liaising with clients, counterparties, external advisers and internal teams to progress matters.\n- Performing legal and factual research and preparing reports, summaries and other supporting documents.\n- Assisting in drafting corporate authorities, conducting company searches, regulatory searches and other due diligence tasks as required.\n- Providing administrative and project support to fee earners and other transactional teams on an ad hoc basis as required.\n\nAttributes/Skills Required\n\n- Strong organisational skills and excellent attention to detail.\n- Strong written and verbal communication skills.\n- Ability to work independently while also contributing positively as part of a team.\n- Proactive approach to problem-solving and willingness to take ownership of tasks.\n- Good project management and transaction coordination skills.\n- Competent in Microsoft Office applications, particularly Word, Excel and Outlook.\n- Ability to handle confidential information with professionalism and discretion.\n- An interest in finance law and developing technical knowledge across Financial Regulatory, General Banking and Securitisation.\n\nThis job description is indicative only and does not represent an exhaustive list of responsibilities. The firm reserves the right to alter or change the responsibilities at any time, in line with the firm’s strategy and business needs.\n…",
-      "stillListed": true
     },
     {
       "id": "jobsdb:94971796",
