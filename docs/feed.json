@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ranAt": "2026-12-04T11:40:33.767Z",
+    "ranAt": "2026-12-05T04:44:01.093Z",
     "complete": false,
     "sources": {
       "jobsdb": "failed: https://hk.jobsdb.com/api/jobsearch/v5/search?siteKey=HK-Main&keywords=trainee+solicitor&pageSize=100&page=1 返回 HTTP 403 Forbidden",
@@ -19,13 +19,30 @@
       "linkedin": "LinkedIn"
     },
     "descriptions": {
-      "fetched": 0,
+      "fetched": 1,
       "skipped": 0,
       "failed": 0,
       "blocked": []
     }
   },
   "jobs": [
+    {
+      "id": "linkedin:4498598905",
+      "source": "linkedin",
+      "tracks": [
+        "paralegal"
+      ],
+      "title": "Corporate Services Manager (Paralegal background)",
+      "company": "KOS International Holdings Limited",
+      "location": "Hong Kong SAR",
+      "salary": null,
+      "postedAt": "2026-12-04",
+      "firstSeenAt": "2026-12-05T04:44:01.093Z",
+      "url": "https://hk.linkedin.com/jobs/view/corporate-services-manager-paralegal-background-at-kos-international-holdings-limited-4498598905",
+      "excerpt": "See more results Corporate Services Manager (Paralegal background) Location: Hong Kong Work Type: Permanent - Listed company - Responsible on paralegal, office admin and executive support - Stable work environment About Our Client We are representing a listed company. Due to the succession planning,…",
+      "description": "See more results\n\nCorporate Services Manager (Paralegal background)\n\nLocation: Hong Kong\n\nWork Type: Permanent\n\n- Listed company\n- Responsible on paralegal, office admin and executive support\n- Stable work environment\n\nAbout Our Client\n\nWe are representing a listed company. Due to the succession planning, they are looking for a Corporate Services Manager to support senior management across legal administration, office operations, and executive support functions. This is a hands-on role requiring the ability to manage multiple priorities while maintaining a high level of confidentiality, professionalism, and accuracy.\n\nAbout The Role\n\n- Assist in the preparation, review, administration, and maintenance of contracts, agreements, corporate documents, and legal records.\n- Coordinate with legal team, regulatory bodies, and professional advisers on legal and corporate matters.\n- Support corporate governance and compliance activities, ensuring proper documentation and adherence to internal policies and regulatory requirements.\n- Prepare meeting materials, reports, presentations, correspondence, and management papers for senior executives.\n- Draft business reports, minutes, and official communications in both English and Chinese.\n- Oversee day-to-day office administration, facilities management, vendor coordination, and office operations.\n- Coordinate company events, management meetings, and special projects as required.\n- Maintain effective relationships with internal and external stakeholders and act as a key point of contact for corporate matters.\n- Handle confidential information with professionalism and discretion.\n- Support process improvements and ensure smooth delivery of corporate services across the organization.\n- Undertake ad hoc assignments and projects as assigned by management.\n\nThe Successful Candidate\n\n- Bachelor's degree in Law, Legal Studies, Business Administration, Corporate Governance, or a related discipline.\n- Minimum 5 years of relevant experience in paralegal and legal administration\n- Strong understanding of legal documentation, corporate governance, and compliance processes.\n- Excellent command of written and spoken English is essential.\n- Strong written Chinese skills with the ability to draft formal business correspondence and reports.\n- Highly proficient in Microsoft Office applications including Word, Excel, and PowerPoint.\n- Detail-minded, resourceful, and able to work independently in a fast-paced environment.\n- Excellent organizational, communication, and stakeholder management skills.\n- Candidate with less experience would be considered as Assistant Manager.\n\nClick \"Apply Now\" to apply for this position or call Kobe Lo at +852 3180 4948 for a confidential discussion. All information collected will be kept in strict confidence and will be used for recruitment purpose only.\n\nConsultant\n\nKobe Lo\n\nManager\n\n852 3180 4948\n\nkobe.lo@kos-intl.com\n\nhttps://www.linkedin.com/in/kobe-lo-b923a282/\n\nReference number: 87084\n\nProfession\n\nLegal and Company Secretarial\n\nParalegal\n\nCompany: KOS International Limited\n\nDate posted: 2nd Dec, 2026\n\nPosted on 2nd Dec, 2026\n\nShare via\n\nSimilar jobs\n\nPosted on 1st Dec, 2026\n\nAssociate Director - Legal, Compliance, Secretariat\n\nHong Kong\n\n- Lead legal & governance matters, secretariat & board support activities\n- HK qualified, PQE 12-15+ experience working for quasi government bodies\n- Proficiency in English & Chinese, immediate available highly regarded\n\nOur client is a high-profile public-interest organisation undergoing an exciting growth phase. They are currently seeking an Associate Director, Legal ...\n\nPosted on 10th Nov, 2026\n\nSenior Company Secretarial Officer - Listed Company\n\nHong Kong\n\n- One man band role, up to 40k\n- Stable business with multinational culture\n- Handle listed an private companies\n\nOur client is a stable and reputable listed company currently looking to appoint a Senior Company Secretarial Officer to support its growing business",
+      "stillListed": true
+    },
     {
       "id": "linkedin:4482048031",
       "source": "linkedin",
