@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ranAt": "2026-12-05T04:44:01.093Z",
+    "ranAt": "2026-12-06T04:18:17.900Z",
     "complete": false,
     "sources": {
       "jobsdb": "failed: https://hk.jobsdb.com/api/jobsearch/v5/search?siteKey=HK-Main&keywords=trainee+solicitor&pageSize=100&page=1 返回 HTTP 403 Forbidden",
@@ -27,6 +27,24 @@
   },
   "jobs": [
     {
+      "id": "linkedin:4472885409",
+      "source": "linkedin",
+      "tracks": [
+        "paralegal"
+      ],
+      "title": "Contract Paralegal (3 to 4-month contract)",
+      "company": "Christie's",
+      "location": "Hong Kong SAR",
+      "salary": null,
+      "postedAt": "2026-12-05",
+      "firstSeenAt": "2026-10-12T15:53:34.866Z",
+      "url": "https://hk.linkedin.com/jobs/view/contract-paralegal-3-to-4-month-contract-at-christie-s-4472885409",
+      "excerpt": "MAJOR RESPONSIBILITIES/TASKS (Duties include but are not limited to the following): Based in Hong Kong, the successful candidate will be part of Christie's Asia Pacific Legal team and report to the Vice President, Deputy General Counsel, APAC. - Conduct legal research into various topics concerning …",
+      "description": "MAJOR RESPONSIBILITIES/TASKS (Duties include but are not limited to the following):\n\nBased in Hong Kong, the successful candidate will be part of Christie's Asia Pacific Legal team and report to the Vice President, Deputy General Counsel, APAC.\n\n- Conduct legal research into various topics concerning art law, art finance, general commercial issues and compliance topics such as data privacy, AML, sanctions and labour law.\n- Draft non-disclosure agreements, demand letters to debtors and other commercial contracts based on global templates.\n- Support copyright clearance and other related intellectual property matters such as tackling online infringement.\n- Liaise with artist representative associations and other colleagues in the relevant departments.\n- Assist with translations and template management.\n\nQUALIFICATION REQUIREMENTS:\n\n- Final or penultimate year student or graduate from LLB or other LLB dual degree.\n- Prior experience in in-house legal teams, barristers’ chambers or law firms is preferred.\n- Diligent and reliable, with high integrity and a strong commitment to professional ethics and confidentiality.\n- Team player and ability to work independently.\n- Highly flexible and adaptive to rapid changes in the working environment.\n- Ability to work under pressure and meet deadlines.\n- Excellent interpersonal skills and organizational skills.\n- Detail-oriented and self-motivated.\n- Excellent command of both spoken and written English, Cantonese and Mandarin.\n- Proficiency in Microsoft Office (Word, Outlook, Excel, PowerPoint and Chinese Word Processing are pre-requisites).\n\nClosing Date\n\n31 January 2027\n\nSalary Range\n\nHKD20,000 to 22,000 per month",
+      "stillListed": true,
+      "suppressNew": true
+    },
+    {
       "id": "linkedin:4498598905",
       "source": "linkedin",
       "tracks": [
@@ -41,7 +59,7 @@
       "url": "https://hk.linkedin.com/jobs/view/corporate-services-manager-paralegal-background-at-kos-international-holdings-limited-4498598905",
       "excerpt": "See more results Corporate Services Manager (Paralegal background) Location: Hong Kong Work Type: Permanent - Listed company - Responsible on paralegal, office admin and executive support - Stable work environment About Our Client We are representing a listed company. Due to the succession planning,…",
       "description": "See more results\n\nCorporate Services Manager (Paralegal background)\n\nLocation: Hong Kong\n\nWork Type: Permanent\n\n- Listed company\n- Responsible on paralegal, office admin and executive support\n- Stable work environment\n\nAbout Our Client\n\nWe are representing a listed company. Due to the succession planning, they are looking for a Corporate Services Manager to support senior management across legal administration, office operations, and executive support functions. This is a hands-on role requiring the ability to manage multiple priorities while maintaining a high level of confidentiality, professionalism, and accuracy.\n\nAbout The Role\n\n- Assist in the preparation, review, administration, and maintenance of contracts, agreements, corporate documents, and legal records.\n- Coordinate with legal team, regulatory bodies, and professional advisers on legal and corporate matters.\n- Support corporate governance and compliance activities, ensuring proper documentation and adherence to internal policies and regulatory requirements.\n- Prepare meeting materials, reports, presentations, correspondence, and management papers for senior executives.\n- Draft business reports, minutes, and official communications in both English and Chinese.\n- Oversee day-to-day office administration, facilities management, vendor coordination, and office operations.\n- Coordinate company events, management meetings, and special projects as required.\n- Maintain effective relationships with internal and external stakeholders and act as a key point of contact for corporate matters.\n- Handle confidential information with professionalism and discretion.\n- Support process improvements and ensure smooth delivery of corporate services across the organization.\n- Undertake ad hoc assignments and projects as assigned by management.\n\nThe Successful Candidate\n\n- Bachelor's degree in Law, Legal Studies, Business Administration, Corporate Governance, or a related discipline.\n- Minimum 5 years of relevant experience in paralegal and legal administration\n- Strong understanding of legal documentation, corporate governance, and compliance processes.\n- Excellent command of written and spoken English is essential.\n- Strong written Chinese skills with the ability to draft formal business correspondence and reports.\n- Highly proficient in Microsoft Office applications including Word, Excel, and PowerPoint.\n- Detail-minded, resourceful, and able to work independently in a fast-paced environment.\n- Excellent organizational, communication, and stakeholder management skills.\n- Candidate with less experience would be considered as Assistant Manager.\n\nClick \"Apply Now\" to apply for this position or call Kobe Lo at +852 3180 4948 for a confidential discussion. All information collected will be kept in strict confidence and will be used for recruitment purpose only.\n\nConsultant\n\nKobe Lo\n\nManager\n\n852 3180 4948\n\nkobe.lo@kos-intl.com\n\nhttps://www.linkedin.com/in/kobe-lo-b923a282/\n\nReference number: 87084\n\nProfession\n\nLegal and Company Secretarial\n\nParalegal\n\nCompany: KOS International Limited\n\nDate posted: 2nd Dec, 2026\n\nPosted on 2nd Dec, 2026\n\nShare via\n\nSimilar jobs\n\nPosted on 1st Dec, 2026\n\nAssociate Director - Legal, Compliance, Secretariat\n\nHong Kong\n\n- Lead legal & governance matters, secretariat & board support activities\n- HK qualified, PQE 12-15+ experience working for quasi government bodies\n- Proficiency in English & Chinese, immediate available highly regarded\n\nOur client is a high-profile public-interest organisation undergoing an exciting growth phase. They are currently seeking an Associate Director, Legal ...\n\nPosted on 10th Nov, 2026\n\nSenior Company Secretarial Officer - Listed Company\n\nHong Kong\n\n- One man band role, up to 40k\n- Stable business with multinational culture\n- Handle listed an private companies\n\nOur client is a stable and reputable listed company currently looking to appoint a Senior Company Secretarial Officer to support its growing business",
-      "stillListed": true
+      "stillListed": false
     },
     {
       "id": "linkedin:4482048031",
@@ -126,6 +144,23 @@
       "url": "https://hk.linkedin.com/jobs/view/paralegal-at-kennedys-4497629592",
       "excerpt": "ROLE Kennedys is looking for a Paralegal to join our Liability Defence Team in Hong Kong. This is an exciting opportunity to join a growing, dynamic and global law firm. TEAM The Kennedys office in Hong Kong was established in 2000 and has now grown to 11 partners and over 30 lawyers, many of whom a…",
       "description": "ROLE\n\nKennedys is looking for a Paralegal to join our Liability Defence Team in Hong Kong. This is an exciting opportunity to join a growing, dynamic and global law firm.\n\nTEAM\n\nThe Kennedys office in Hong Kong was established in 2000 and has now grown to 11 partners and over 30 lawyers, many of whom are multi-lingual. As one of the leading international firms in Hong Kong, our core practice areas include insurance and reinsurance, corporate insurance, corporate and commercial, litigation and dispute resolution, financial services and corporate regulatory and compliance, information technology, cyber and data privacy, healthcare including medical negligence, and casualty.\n\nKennedys dedicated Liability Defence Team is consistently recognised as amongst the best in Hong Kong. We handle a wide range of claims from minor slip and fall casualty accidents to high-profile complex catastrophic accidents, as well as motor and property damage claims. Our clients include some of the largest insurers in the world and major employers in Hong Kong.\n\nWORK\n\n- Providing support to the team in handling liability claims and Court proceedings including employees' compensation, public liability, motor and property damage.\n- Assisting the team in handling complex cases involving catastrophic injuries, causation issues and novel duty of care arguments.\n- Drafting Court documents and correspondences with various parties.\n\nRequired Experience\n\n- A Diploma in Legal Studies or a law degree.\n- At least 3 years' experience in personal injury and employees' compensation claims (preferably for defendants), able to work independently with minimal supervision.\n- Experienced in procedural rules and insurance matters and have the ability to manage fast-moving complex cases.\n- Excellent command of English and Chinese (spoken and written) and strong interpersonal skills.\n- Adept at working within a team in a high paced environment.\n\nPlease let us know if you require any additional support or adjustments to be made in order to submit your application to Kennedys.",
+      "stillListed": true
+    },
+    {
+      "id": "linkedin:4496711042",
+      "source": "linkedin",
+      "tracks": [
+        "paralegal"
+      ],
+      "title": "Finance Paralegal – International Law firm",
+      "company": "Taylor Root",
+      "location": "Hong Kong, Hong Kong SAR",
+      "salary": null,
+      "postedAt": "2026-12-01",
+      "firstSeenAt": "2026-12-06T04:18:17.900Z",
+      "url": "https://hk.linkedin.com/jobs/view/finance-paralegal-%E2%80%93-international-law-firm-at-taylor-root-4496711042",
+      "excerpt": "We are partnering with a leading international law firm seeking Paralegals/ Legal Assistants with experience in lending transactions to join their well-established and growing Finance in Hong Kong. The role Working alongside a team of highly experienced Lawyers and Partners on a broad range of finan…",
+      "description": "We are partnering with a leading international law firm seeking Paralegals/ Legal Assistants with experience in lending transactions to join their well-established and growing Finance in Hong Kong.\n\nThe role\nWorking alongside a team of highly experienced Lawyers and Partners on a broad range of financing matters including: Maritime Transactions, Shipping Finance, General Syndicated Lending, Financing of Vessels, Offshore Finance Transactions.\n\nAbout you\n\n- 1+ years of experience gained within a reputable Regional / International or Offshore law firm doing finance transactions. Experience in maritime would be highly preferred.\n- Excellent language skills, including written and spoken English, Cantonese, and Mandarin, are essential\n- Strong attention to detail with the ability to manage multiple priorities with high level of accuracy, strong analytical mindset, and ability to meet tight deadlines\n- Team player and comfortable managing responsibilities with minimal supervision\n- Degree in Law or a related discipline",
       "stillListed": true
     },
     {
@@ -424,24 +459,6 @@
       "suppressNew": true
     },
     {
-      "id": "linkedin:4472885409",
-      "source": "linkedin",
-      "tracks": [
-        "paralegal"
-      ],
-      "title": "Contract Paralegal (3 to 4-month contract)",
-      "company": "Christie's",
-      "location": "Hong Kong SAR",
-      "salary": null,
-      "postedAt": "2026-11-14",
-      "firstSeenAt": "2026-10-12T15:53:34.866Z",
-      "url": "https://hk.linkedin.com/jobs/view/contract-paralegal-3-to-4-month-contract-at-christie-s-4472885409",
-      "excerpt": "MAJOR RESPONSIBILITIES/TASKS (Duties include but are not limited to the following): Based in Hong Kong, the successful candidate will be part of Christie's Asia Pacific Legal team and report to the Vice President, Deputy General Counsel, APAC. - Conduct legal research into various topics concerning …",
-      "description": "MAJOR RESPONSIBILITIES/TASKS (Duties include but are not limited to the following):\n\nBased in Hong Kong, the successful candidate will be part of Christie's Asia Pacific Legal team and report to the Vice President, Deputy General Counsel, APAC.\n\n- Conduct legal research into various topics concerning art law, art finance, general commercial issues and compliance topics such as data privacy, AML, sanctions and labour law.\n- Draft non-disclosure agreements, demand letters to debtors and other commercial contracts based on global templates.\n- Support copyright clearance and other related intellectual property matters such as tackling online infringement.\n- Liaise with artist representative associations and other colleagues in the relevant departments.\n- Assist with translations and template management.\n\nQUALIFICATION REQUIREMENTS:\n\n- Final or penultimate year student or graduate from LLB or other LLB dual degree.\n- Prior experience in in-house legal teams, barristers’ chambers or law firms is preferred.\n- Diligent and reliable, with high integrity and a strong commitment to professional ethics and confidentiality.\n- Team player and ability to work independently.\n- Highly flexible and adaptive to rapid changes in the working environment.\n- Ability to work under pressure and meet deadlines.\n- Excellent interpersonal skills and organizational skills.\n- Detail-oriented and self-motivated.\n- Excellent command of both spoken and written English, Cantonese and Mandarin.\n- Proficiency in Microsoft Office (Word, Outlook, Excel, PowerPoint and Chinese Word Processing are pre-requisites).\n\nClosing Date\n\n31 January 2027\n\nSalary Range\n\nHKD20,000 to 22,000 per month",
-      "stillListed": true,
-      "suppressNew": true
-    },
-    {
       "id": "jobsdb:94971796",
       "source": "jobsdb",
       "tracks": [
@@ -595,7 +612,7 @@
       "url": "https://hk.linkedin.com/jobs/view/m-a-corporate-paralegal-%E2%80%93-international-law-firm-at-taylor-root-4487709935",
       "excerpt": "The well-established and growing Corporate & Commercial practice of this top-tier international law firm is seeking Paralegals to join their busy team in Hong Kong. The experienced Partners in the team have strong track record in public takeovers, mergers and acquisitions, TMT and general corporate …",
       "description": "The well-established and growing Corporate & Commercial practice of this top-tier international law firm is seeking Paralegals to join their busy team in Hong Kong. The experienced Partners in the team have strong track record in public takeovers, mergers and acquisitions, TMT and general corporate work acting for a broad array of Chinese and international clients.\n\nExperience and Skills\n\n- Conduct legal research and assist in drafting, reviewing and proofreading legal documents\n- Assisting with legal due diligence exercises and preparing legal due diligence questionnaires and reports.\n- Conducting legal and company research and analysis and assisting with verification of disclosure documents\n- 1-4 years of experience in IPO, Private Equity, Capital Markets, M&A and TMT matters gained within a reputable international or regional law firm\n- Strong language skills in English, Cantonese, and Mandarin (written and spoken) are essential\n- Degree in Law or a related discipline\n\nThis is an excellent opportunity for Capital Markets Paralegals who are eager to move to a broader Corporate & Commercial practice with better work life balance",
-      "stillListed": true
+      "stillListed": false
     },
     {
       "id": "jobsdb:95120324",
@@ -630,7 +647,7 @@
       "url": "https://hk.linkedin.com/jobs/view/paralegal-investment-funds-%E2%80%93-international-law-firm-at-taylor-root-4475528659",
       "excerpt": "Market leading Investment Funds practice with strongest partners in their field and recognized as the 'very efficient and collaborative' team is seeking Paralegals who are eager to contribute to a fast-paced international law firm environment. What you would be doing: - Conduct legal research for re…",
       "description": "Market leading Investment Funds practice with strongest partners in their field and recognized as the 'very efficient and collaborative' team is seeking Paralegals who are eager to contribute to a fast-paced international law firm environment.\n\nWhat you would be doing:\n\n- Conduct legal research for regulatory work and draft legal documents in accordance with the instructions of the lawyers\n- Undertake SFC licensing applications for asset management and other clients, including drafting applications, supporting documents and liaising with the SFC\n- Assist with SFC fund authorisation applications including helping with the drafting of application documents and coordinating in the process\n- Review Chinese translation of certain legal documents\n\nWhat you would have:\n\n- Atleast 1 year of experience gained within a reputable regional or international law firm doing funds work\n- Excellent language skills, including written and spoken English, Cantonese, and Mandarin\n- University degree in law or a business related discipline\n- Knowledge and experience in SFC licensing would be highly preferred",
-      "stillListed": true,
+      "stillListed": false,
       "suppressNew": true
     },
     {
