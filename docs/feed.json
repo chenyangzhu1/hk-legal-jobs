@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ranAt": "2026-12-06T04:18:17.900Z",
+    "ranAt": "2026-12-07T04:38:32.055Z",
     "complete": false,
     "sources": {
       "jobsdb": "failed: https://hk.jobsdb.com/api/jobsearch/v5/search?siteKey=HK-Main&keywords=trainee+solicitor&pageSize=100&page=1 返回 HTTP 403 Forbidden",
@@ -19,13 +19,31 @@
       "linkedin": "LinkedIn"
     },
     "descriptions": {
-      "fetched": 1,
+      "fetched": 0,
       "skipped": 0,
       "failed": 0,
       "blocked": []
     }
   },
   "jobs": [
+    {
+      "id": "linkedin:4464884736",
+      "source": "linkedin",
+      "tracks": [
+        "paralegal"
+      ],
+      "title": "Paralegal (Speculative)",
+      "company": "Simpson Thacher & Bartlett LLP",
+      "location": "Hong Kong SAR",
+      "salary": null,
+      "postedAt": "2026-12-06",
+      "firstSeenAt": "2026-10-12T15:53:34.866Z",
+      "url": "https://hk.linkedin.com/jobs/view/paralegal-speculative-at-simpson-thacher-bartlett-llp-4464884736",
+      "excerpt": "The firm Simpson Thacher is seeking a career paralegal to join our Hong Kong office or Tokyo office. The Paralegal is responsible for performing a broad variety of work during all phases of various transactions within their specific practice area. This role works under the supervision and direction …",
+      "description": "The firm\n\nSimpson Thacher is seeking a career paralegal to join our Hong Kong office or Tokyo office. The Paralegal is responsible for performing a broad variety of work during all phases of various transactions within their specific practice area. This role works under the supervision and direction of an experienced attorney.\n\nDescription/Job Summary\n\n- Assist attorneys with preparation of legal documents, due diligence review, subscription document review and tracking, and related tasks\n- Translation of documents\n- Complete forms required for the formation/dissolution/amendment and qualification of corporations, LLC’s and partnerships\n- Organize and maintain electronic files, and paper files where necessary\n- Organize and maintain due diligence and subscription documents\n- Perform due diligence searches\n- Utilize and manage electronic databases\n- Proofread, organize and track documents; prepare closing sets of necessary documents following completion of a transaction; organize and distribute post-closing documents\n- Assist with document/information gathering, logistics and coordination of items received\n- Maintain well organized files\n- Update document management platforms and databases and categorize documents for efficient accessibility\n- Liaise with internal departments and outside vendors\n- Perform other tasks as assigned by deal teams\n- Be flexible to adjust hours to meet departmental need\n\nRequired Skills\n\n- Fluency in both English and Chinese or additional languages such as Korean or Japanese\n- Detail oriented, with excellent organizational and communication skills\n- Able to work in a fast paced environment, both independently or on a team\n- Flexibility, time management and an ability to prioritize tasks and deadlines\n- Proficiency with legal terminology relevant to the industry\n- Critical thinking and solution oriented mindset\n- Present information clearly and concisely, both verbally and in writing\n- Self-starter who can organize, plan and complete multi-task work activities\n- Ability to proofread for contextual, grammatical and spelling errors\n\nPreferred Skills\n\n- Related experience in a law firm or other professional services firm\n- Knowledge of MS Office applications and Excel preferred\n\nRequired Education\n\nBachelor’s degree or Law degree required",
+      "stillListed": true,
+      "suppressNew": true
+    },
     {
       "id": "linkedin:4472885409",
       "source": "linkedin",
@@ -439,24 +457,6 @@
       "excerpt": "Job Type Full Time Job Reference # 343583BR City Hong Kong SAR, Singapore Key Responsibilities Do you have a keen interest in working in a legal department? Do you have a background or desire to learn more about preparing, drafting, reviewing and negotiating simple contracts such as engagement lette…",
       "description": "Job Type\n\nFull Time\n\nJob Reference #\n\n343583BR\n\nCity\n\nHong Kong SAR, Singapore\n\nKey Responsibilities\n\nDo you have a keen interest in working in a legal department? Do you have a background or desire to learn more about preparing, drafting, reviewing and negotiating simple contracts such as engagement letters or non-disclosure agreements? We are looking for someone to:\n\n- Review and negotiate or assist with the negotiation of engagement letters and non-disclosure agreements in English and Chinese\n- Prepare, review and assist with documentation relating to equity capital markets transactions, such as IPO ancillary documents, placing agreements, investor representation letters, disclaimers and case studies\n- Prepare, review and assist with documentation relating to MTN (Medium Term Note) programmes or other securitized products\n- Review Chinese versions of legal documentation\n- Participate in internal special projects\n\nThe team\n\nYou’ll be part of the Legal Execution and Corporate Secretary team (“LECS”) in Singapore or Hong Kong, that provides high quality, timely, independent and cost-effective support for Group Legal. You will mainly assist the lawyers in the Global Banking legal team in Asia, who are responsible for advising our Global Banking colleagues on legal and regulatory matters related to the equity and debt capital markets services they offer to our clients across Asia. You will also be expected to work with other members of LECS and Group Legal in relation to a wide variety of legal and regulatory issues when required.\n\nYour Skills And Experience\n\nYou have:\n\n- a law degree\n- ideally worked 2 years’ in a similar position before, either at a law firm or in an investment bank or wealth management environment\n- the ability to multi-task\n- a strong attention to details coupled with a solution orientated approach\n- a willingness to learn and work a team player\n\nYou are:\n\n- able to read and write in English and Chinese. Fluency in reading and writing Chinese is essential due to high volume of North Asia work.\n- persistent in reaching defined objectives with stamina, initiative and drive\n- able to handle pressure and used to working to deadlines\n- comfortable in working in a dynamic and varied legal environment\n- an excellent team player and as such an expert at building networks and connections and in communicating across rank and cultures\n- you’re curious to explore how AI can improve how we build, deliver, and optimize workflows. You do this with sound judgment – validating outputs and aligning with policies, risk standards, and ethical use\n\nAbout Us\nUBS is a leading and truly global wealth manager and the leading universal bank in Switzerland. We also provide diversified asset management solutions and focused investment banking capabilities. Headquartered in Zurich, Switzerland, UBS is present in more than 50 markets around the globe.\n\nWe know that great work is never done alone. That’s why we place collaboration at the heart of everything we do. Because together, we’re more than ourselves. Want to find out more? Visit ubs.com/careers.\n\nJoin us\n\nAt UBS, we know that it's our people, with their diverse skills, experiences and backgrounds, who drive our ongoing success. We’re dedicated to our craft and passionate about putting our people first, with new challenges, a supportive team, opportunities to grow and flexible working options when possible. Our inclusive culture brings out the best in our employees, wherever they are on their career journey. And we use artificial intelligence (AI) to work smarter and more efficiently. We also recognize that great work is never done alone. That’s why collaboration is at the heart of everything we do. Because together, we’re more than ourselves.\n\nWe’re committed to disability inclusion and if you need reasonable accommodation/adjustments throughout our recruitment process, you can always contact us.\n\nContact Details\n\nUBS Business Solutions SA\n\nUBS Recruiting\n\nDisclaimer / Policy stat…",
       "stillListed": false
-    },
-    {
-      "id": "linkedin:4464884736",
-      "source": "linkedin",
-      "tracks": [
-        "paralegal"
-      ],
-      "title": "Paralegal (Speculative)",
-      "company": "Simpson Thacher & Bartlett LLP",
-      "location": "Hong Kong SAR",
-      "salary": null,
-      "postedAt": "2026-11-15",
-      "firstSeenAt": "2026-10-12T15:53:34.866Z",
-      "url": "https://hk.linkedin.com/jobs/view/paralegal-speculative-at-simpson-thacher-bartlett-llp-4464884736",
-      "excerpt": "The firm Simpson Thacher is seeking a career paralegal to join our Hong Kong office or Tokyo office. The Paralegal is responsible for performing a broad variety of work during all phases of various transactions within their specific practice area. This role works under the supervision and direction …",
-      "description": "The firm\n\nSimpson Thacher is seeking a career paralegal to join our Hong Kong office or Tokyo office. The Paralegal is responsible for performing a broad variety of work during all phases of various transactions within their specific practice area. This role works under the supervision and direction of an experienced attorney.\n\nDescription/Job Summary\n\n- Assist attorneys with preparation of legal documents, due diligence review, subscription document review and tracking, and related tasks\n- Translation of documents\n- Complete forms required for the formation/dissolution/amendment and qualification of corporations, LLC’s and partnerships\n- Organize and maintain electronic files, and paper files where necessary\n- Organize and maintain due diligence and subscription documents\n- Perform due diligence searches\n- Utilize and manage electronic databases\n- Proofread, organize and track documents; prepare closing sets of necessary documents following completion of a transaction; organize and distribute post-closing documents\n- Assist with document/information gathering, logistics and coordination of items received\n- Maintain well organized files\n- Update document management platforms and databases and categorize documents for efficient accessibility\n- Liaise with internal departments and outside vendors\n- Perform other tasks as assigned by deal teams\n- Be flexible to adjust hours to meet departmental need\n\nRequired Skills\n\n- Fluency in both English and Chinese or additional languages such as Korean or Japanese\n- Detail oriented, with excellent organizational and communication skills\n- Able to work in a fast paced environment, both independently or on a team\n- Flexibility, time management and an ability to prioritize tasks and deadlines\n- Proficiency with legal terminology relevant to the industry\n- Critical thinking and solution oriented mindset\n- Present information clearly and concisely, both verbally and in writing\n- Self-starter who can organize, plan and complete multi-task work activities\n- Ability to proofread for contextual, grammatical and spelling errors\n\nPreferred Skills\n\n- Related experience in a law firm or other professional services firm\n- Knowledge of MS Office applications and Excel preferred\n\nRequired Education\n\nBachelor’s degree or Law degree required",
-      "stillListed": true,
-      "suppressNew": true
     },
     {
       "id": "jobsdb:94971796",
