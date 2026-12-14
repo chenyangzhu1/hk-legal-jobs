@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ranAt": "2026-12-13T10:18:17.176Z",
+    "ranAt": "2026-12-14T10:59:30.865Z",
     "complete": false,
     "sources": {
       "jobsdb": "failed: https://hk.jobsdb.com/api/jobsearch/v5/search?siteKey=HK-Main&keywords=trainee+solicitor&pageSize=100&page=1 返回 HTTP 403 Forbidden",
@@ -19,13 +19,30 @@
       "linkedin": "LinkedIn"
     },
     "descriptions": {
-      "fetched": 0,
+      "fetched": 1,
       "skipped": 0,
       "failed": 0,
       "blocked": []
     }
   },
   "jobs": [
+    {
+      "id": "linkedin:4500940245",
+      "source": "linkedin",
+      "tracks": [
+        "paralegal"
+      ],
+      "title": "lawyer, paralegal and supporting staff",
+      "company": "Leung, Leung & Co.",
+      "location": "Hong Kong, Hong Kong SAR",
+      "salary": null,
+      "postedAt": "2026-12-14",
+      "firstSeenAt": "2026-12-14T10:59:30.865Z",
+      "url": "https://www.linkedin.com/jobs/view/4500940245",
+      "excerpt": "Company Description Leung, Leung & Co. is a Hong Kong–based law firm providing legal services to individuals and organizations across a range of practice areas. The firm is committed to high professional standards, practical solutions, and clear communication. Team members collaborate closely to sup…",
+      "description": "Company Description Leung, Leung & Co. is a Hong Kong–based law firm providing legal services to individuals and organizations across a range of practice areas. The firm is committed to high professional standards, practical solutions, and clear communication. Team members collaborate closely to support clients with efficient, reliable, and ethical representation. The firm values continuous learning, professional development, and a respectful, inclusive workplace. Joining Leung, Leung & Co. offers the opportunity to contribute meaningfully to clients’ matters while developing a long-term career in the legal field.\n\nRole Description This is a full-time, on-site role based in Hong Kong for lawyers, paralegals, and supporting staff. Team members will assist with case preparation, legal research, drafting and reviewing legal documents, and organizing case files. Responsibilities may include communicating with clients, coordinating with external parties such as courts and government agencies, and managing deadlines and schedules. Supporting staff will help with document management, filing, administrative support, and maintaining accurate records and databases. Personality is the most important quality we are looking for.",
+      "stillListed": true
+    },
     {
       "id": "linkedin:4501325005",
       "source": "linkedin",
