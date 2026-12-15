@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ranAt": "2026-12-14T10:59:30.865Z",
+    "ranAt": "2026-12-15T17:03:21.747Z",
     "complete": false,
     "sources": {
       "jobsdb": "failed: https://hk.jobsdb.com/api/jobsearch/v5/search?siteKey=HK-Main&keywords=trainee+solicitor&pageSize=100&page=1 返回 HTTP 403 Forbidden",
@@ -19,7 +19,7 @@
       "linkedin": "LinkedIn"
     },
     "descriptions": {
-      "fetched": 1,
+      "fetched": 0,
       "skipped": 0,
       "failed": 0,
       "blocked": []
@@ -41,7 +41,7 @@
       "url": "https://www.linkedin.com/jobs/view/4500940245",
       "excerpt": "Company Description Leung, Leung & Co. is a Hong Kong–based law firm providing legal services to individuals and organizations across a range of practice areas. The firm is committed to high professional standards, practical solutions, and clear communication. Team members collaborate closely to sup…",
       "description": "Company Description Leung, Leung & Co. is a Hong Kong–based law firm providing legal services to individuals and organizations across a range of practice areas. The firm is committed to high professional standards, practical solutions, and clear communication. Team members collaborate closely to support clients with efficient, reliable, and ethical representation. The firm values continuous learning, professional development, and a respectful, inclusive workplace. Joining Leung, Leung & Co. offers the opportunity to contribute meaningfully to clients’ matters while developing a long-term career in the legal field.\n\nRole Description This is a full-time, on-site role based in Hong Kong for lawyers, paralegals, and supporting staff. Team members will assist with case preparation, legal research, drafting and reviewing legal documents, and organizing case files. Responsibilities may include communicating with clients, coordinating with external parties such as courts and government agencies, and managing deadlines and schedules. Supporting staff will help with document management, filing, administrative support, and maintaining accurate records and databases. Personality is the most important quality we are looking for.",
-      "stillListed": true
+      "stillListed": false
     },
     {
       "id": "linkedin:4501325005",
@@ -298,7 +298,7 @@
       "url": "https://hk.linkedin.com/jobs/view/ip-paralegal-at-simmons-simmons-4444378192",
       "excerpt": "Main purpose of the role: To support the IP team on Hong Kong and China trade mark matters, and assist with international trade mark portfolio management Main duties and responsibilities: - Prepare and file documents for Hong Kong trade mark applications, registrations and related proceedings - Main…",
       "description": "Main purpose of the role:\n\nTo support the IP team on Hong Kong and China trade mark matters, and assist with international trade mark portfolio management\n\nMain duties and responsibilities:\n\n- Prepare and file documents for Hong Kong trade mark applications, registrations and related proceedings\n- Maintain trade mark portfolios, including docketing, record updates and deadline monitoring\n- Liaise with clients, overseas associates and trade mark offices\n- Draft reports on office actions and assist with responses and submissions\n- Conduct trade mark clearance searches and prepare search reports\n- Conduct trade mark, company and online research\n- Support trade mark prosecution, portfolio management and related projects across multiple jurisdictions\n- Assist with investigations into potential trade mark infringements and preparation of cease-and-desist letters\n- Prepare fee estimates, portfolio summaries and status reports\n- Undertake other duties as assigned by fee earners\n\nPerson Specifications:\n\nEducation / Qualifications / Experience:\n\n- Post-secondary education; diploma or degree preferred\n- 3 to 4 years of trade mark experience\n- Experience handling national trade mark and Madrid Protocol matters\n- Exposure to regional or international trade mark portfolio management\n- Knowledge of registered designs and patent formalities is an advantage\n- Excellent written and spoken English and Cantonese and/or Mandarin\n\nKnowledge and Technical Skills:\n\n- Good understanding of trade mark prosecution and portfolio management\n- Familiarity with Hong Kong and regional trade mark practice and WIPO Madrid System procedures\n- Strong drafting, research and communication skills\n- Strong analytical and problem-solving abilities\n- Proficient in Microsoft Office and legal technology platforms; familiarity with AI tools is an advantage\n- Strong attention to detail and accuracy\n\nGeneral Skills:\n\n- Ability to work independently and meet deadlines\n- Strong organisational and prioritisation skills\n- Team-oriented with a collaborative approach\n- Strong client-service and interpersonal skills\n- Adaptable, reliable and proactive\n- Detail-oriented with good judgement and professionalism",
-      "stillListed": true,
+      "stillListed": false,
       "suppressNew": true
     },
     {
