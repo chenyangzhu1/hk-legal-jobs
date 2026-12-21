@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ranAt": "2026-12-20T02:24:02.603Z",
+    "ranAt": "2026-12-21T02:41:21.727Z",
     "complete": false,
     "sources": {
       "jobsdb": "failed: https://hk.jobsdb.com/api/jobsearch/v5/search?siteKey=HK-Main&keywords=trainee+solicitor&pageSize=100&page=1 返回 HTTP 403 Forbidden",
@@ -41,7 +41,7 @@
       "url": "https://hk.linkedin.com/jobs/view/banking-and-finance-paralegal-international-law-firm-at-seamless-recruit-4502939236",
       "excerpt": "A Top Tier International Law Firm is currently seeking a detail minded paralegal to join their team in response to the growing deals. This team is mostly focused on Banking and Finance related work. Key responsibilities: · Draft and review legal documents related to Banking and Finance matters · Per…",
       "description": "A Top Tier International Law Firm is currently seeking a detail minded paralegal to join their team in response to the growing deals. This team is mostly focused on Banking and Finance related work.\n\nKey responsibilities:\n· Draft and review legal documents related to Banking and Finance matters\n· Perform legal research\n· Assist in incorporation and reorganization of entities\n· Conduct verification and due diligence check\n· Provide administrative assistance to partners and lawyers\n· Other Ad hoc tasks as required\n\nJob requirements:\n· LLB, LLM or JD\n· 1 year of full-time law firm experience\n· Fluent in Cantonese and English\n· Eligible to work in Hong Kong (Applicants without a valid work visa will not be considered)\n\nIf you are interested in this position, please send your CV to aloris@seamlessrecruit.com",
-      "stillListed": true
+      "stillListed": false
     },
     {
       "id": "linkedin:4502133708",
