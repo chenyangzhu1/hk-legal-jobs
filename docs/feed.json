@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ranAt": "2026-12-23T03:40:06.851Z",
+    "ranAt": "2026-12-24T03:42:55.818Z",
     "complete": false,
     "sources": {
       "jobsdb": "failed: https://hk.jobsdb.com/api/jobsearch/v5/search?siteKey=HK-Main&keywords=trainee+solicitor&pageSize=100&page=1 返回 HTTP 403 Forbidden",
@@ -19,13 +19,47 @@
       "linkedin": "LinkedIn"
     },
     "descriptions": {
-      "fetched": 0,
+      "fetched": 1,
       "skipped": 0,
       "failed": 0,
       "blocked": []
     }
   },
   "jobs": [
+    {
+      "id": "linkedin:4505923394",
+      "source": "linkedin",
+      "tracks": [
+        "paralegal"
+      ],
+      "title": "Litigation Paralegal - International Law Firm",
+      "company": "Michael Page",
+      "location": "Hong Kong SAR",
+      "salary": null,
+      "postedAt": "2026-12-23",
+      "firstSeenAt": "2026-12-24T03:42:55.818Z",
+      "url": "https://hk.linkedin.com/jobs/view/litigation-paralegal-international-law-firm-at-michael-page-4505923394",
+      "excerpt": "- Litigation focus, with 3+ years of experience - International law firm About Our Client Our client is a well-established international law firm with a strong global presence and a reputable dispute resolution practice. They are currently seeking a motivated and detail-oriented Litigation Paralegal…",
+      "description": "- Litigation focus, with 3+ years of experience\n- International law firm\n\nAbout Our Client\n\nOur client is a well-established international law firm with a strong global presence and a reputable dispute resolution practice. They are currently seeking a motivated and detail-oriented Litigation Paralegal to join their Hong Kong office.\n\nJob Description\n\n- Provide comprehensive paralegal support to the litigation and dispute resolution team on a wide range of contentious matters.\n- Assist with court filings, service of legal documents and coordination with courts, tribunals and external parties.\n- Assist in handling commercial litigation, arbitration, regulatory investigations and other dispute resolution matters.\n- Prepare, review and organise legal documents, including pleadings, affidavits, witness statements, court bundles and other litigation-related documentation.\n- Conduct legal research on relevant case law, legislation and procedural requirements.\n- Manage litigation files, maintain case records and monitor court deadlines to ensure compliance with procedural requirements.\n- Support lawyers in trial preparation, including compiling hearing bundles, reviewing evidence and coordinating with witnesses.\n- Provide general administrative and legal support to ensure the smooth operation of the litigation practice\n\nThe Successful Applicant\n\n- Bachelor's degree in Law, Legal Studies or a related discipline.\n- Minimum 2-3 years of relevant litigation paralegal experience, preferably gained from an international or reputable local law firm.\n- Solid exposure to commercial litigation, dispute resolution or arbitration matters.\n- Familiarity with Hong Kong court procedures, litigation documentation and filing requirements.\n- Experience in preparing court bundles, conducting legal research and managing litigation documents.\n- Excellent communication and interpersonal skills, with the ability to work effectively in a fast-paced, professional environment.\n- Good command of written and spoken English and Chinese, including Mandarin.\n\nWhat's On Offer\n\n/\n\nQuote job ref: JN-122026-7170079",
+      "stillListed": true
+    },
+    {
+      "id": "linkedin:4497629592",
+      "source": "linkedin",
+      "tracks": [
+        "paralegal"
+      ],
+      "title": "Paralegal",
+      "company": "Kennedys",
+      "location": "Quarry Bay, Hong Kong SAR",
+      "salary": null,
+      "postedAt": "2026-12-23",
+      "firstSeenAt": "2026-12-02T18:30:42.564Z",
+      "url": "https://hk.linkedin.com/jobs/view/paralegal-at-kennedys-4497629592",
+      "excerpt": "ROLE Kennedys is looking for a Paralegal to join our Liability Defence Team in Hong Kong. This is an exciting opportunity to join a growing, dynamic and global law firm. TEAM The Kennedys office in Hong Kong was established in 2000 and has now grown to 11 partners and over 30 lawyers, many of whom a…",
+      "description": "ROLE\n\nKennedys is looking for a Paralegal to join our Liability Defence Team in Hong Kong. This is an exciting opportunity to join a growing, dynamic and global law firm.\n\nTEAM\n\nThe Kennedys office in Hong Kong was established in 2000 and has now grown to 11 partners and over 30 lawyers, many of whom are multi-lingual. As one of the leading international firms in Hong Kong, our core practice areas include insurance and reinsurance, corporate insurance, corporate and commercial, litigation and dispute resolution, financial services and corporate regulatory and compliance, information technology, cyber and data privacy, healthcare including medical negligence, and casualty.\n\nKennedys dedicated Liability Defence Team is consistently recognised as amongst the best in Hong Kong. We handle a wide range of claims from minor slip and fall casualty accidents to high-profile complex catastrophic accidents, as well as motor and property damage claims. Our clients include some of the largest insurers in the world and major employers in Hong Kong.\n\nWORK\n\n- Providing support to the team in handling liability claims and Court proceedings including employees' compensation, public liability, motor and property damage.\n- Assisting the team in handling complex cases involving catastrophic injuries, causation issues and novel duty of care arguments.\n- Drafting Court documents and correspondences with various parties.\n\nRequired Experience\n\n- A Diploma in Legal Studies or a law degree.\n- At least 3 years' experience in personal injury and employees' compensation claims (preferably for defendants), able to work independently with minimal supervision.\n- Experienced in procedural rules and insurance matters and have the ability to manage fast-moving complex cases.\n- Excellent command of English and Chinese (spoken and written) and strong interpersonal skills.\n- Adept at working within a team in a high paced environment.\n\nPlease let us know if you require any additional support or adjustments to be made in order to submit your application to Kennedys.",
+      "stillListed": true
+    },
     {
       "id": "linkedin:4502863380",
       "source": "linkedin",
@@ -41,7 +75,7 @@
       "url": "https://hk.linkedin.com/jobs/view/bilingual-english-mandarin-chinese-paralegal-at-bruntwork-4502863380",
       "excerpt": "Job Overview Our client is looking for an experienced and bilingual Remote Paralegal / Legal Assistant to provide legal and administrative support to a US-based law firm. The successful candidate must be fluent in both English and Mandarin Chinese, with the ability to communicate professionally, pre…",
       "description": "Job Overview\nOur client is looking for an experienced and bilingual Remote Paralegal / Legal Assistant to provide legal and administrative support to a US-based law firm. The successful candidate must be fluent in both English and Mandarin Chinese, with the ability to communicate professionally, prepare documentation, and assist with legal matters in both languages. Our client is seeking someone with experience working in a legal environment who can support attorneys with case preparation, legal documentation, research, client communication, and matter coordination.\n\nSchedule:\n\n- Monday–Friday, 9:00 AM–5:30 PM Pacific Time (California, USA), with a 30-minute lunch break (35 hours or more per week).\n\nResponsibilities:\n\n- Provide day-to-day paralegal and legal administrative support to attorneys.\n- Communicate professionally with English- and Mandarin-speaking clients, including handling inquiries and correspondence.\n- Draft, prepare, proofread, and format legal documents, correspondence, pleadings, and case-related materials.\n- Translate or assist with English–Mandarin legal correspondence and documentation as required.\n- Conduct legal research and prepare case summaries and supporting documentation.\n- Organize and maintain client files, case records, and legal documentation.\n- Assist with case management, deadlines, court calendars, and filing requirements.\n- Coordinate with clients, attorneys, courts, and other relevant parties.\n- Assist with discovery preparation, document review, and evidence organization.\n- Schedule meetings, depositions, consultations, and other legal appointments.\n- Maintain confidentiality and keep legal records organized and up to date.\n\nRequirements:\n\n- At least 3 years of relevant experience as a Paralegal, Legal Assistant, or in a similar legal support role (Mid-Level to Senior).\n- Fluency in English and Mandarin Chinese, with mandatory spoken and written proficiency in both languages.\n- Submission of a voice recording demonstrating proficiency in both English and Mandarin Chinese.\n- Ability to communicate professionally with clients in both languages.\n- Strong knowledge of legal terminology, documentation, and administrative procedures.\n- Excellent legal research, drafting, proofreading, and document preparation skills.\n- Experience using legal case management systems and document management platforms.\n- Strong organizational skills and attention to detail.\n- Ability to manage multiple legal matters and meet deadlines.\n- Professionalism and discretion when handling confidential information.\n- Ability to work independently with minimal supervision.\n\nNice to Have:\n\n- Previous experience working with a US-based law firm.\n- Experience supporting litigation, business disputes, real estate, corporate, estate planning, or family law matters.\n- Familiarity with US legal procedures and court filing processes.\n- Experience using legal research platforms and electronic filing systems.\n- Experience assisting Mandarin-speaking clients with legal matters.\n\nIndependent Contractor Perks\n\n- Permanent work from home\n- Immediate hiring\n- Health Insurance Coverage for eligible locations\n\nNote\nPlease click the \"Apply\" button to complete your application, including the assessment questions, technical check, and voice recording. Your hourly pay rate will be established based on your performance in the application process; submissions with all requirements fulfilled will receive priority review.\n\nOne application, multiple possibilities: When you apply, our team reviews your background against all current openings, not just this one! If a different role fits your skills, we'll get in touch! We also encourage you to keep exploring our job board and apply directly to any position that excites you.",
-      "stillListed": true
+      "stillListed": false
     },
     {
       "id": "linkedin:4504537993",
@@ -316,23 +350,6 @@
       "excerpt": "About Our Client We are representing a listed company. Due to the succession planning, they are looking for a Corporate Services Manager to support senior management across legal administration, office operations, and executive support functions. This is a hands-on role requiring the ability to mana…",
       "description": "About Our Client\nWe are representing a listed company. Due to the succession planning, they are looking for a Corporate Services Manager to support senior management across legal administration, office operations, and executive support functions. This is a hands-on role requiring the ability to manage multiple priorities while maintaining a high level of confidentiality, professionalism, and accuracy.\n\nAbout the Role\n\n- Assist in the preparation, review, administration, and maintenance of contracts, agreements, corporate documents, and legal records.\n- Coordinate with legal team, regulatory bodies, and professional advisers on legal and corporate matters.\n- Support corporate governance and compliance activities, ensuring proper documentation and adherence to internal policies and regulatory requirements.\n- Prepare meeting materials, reports, presentations, correspondence, and management papers for senior executives.\n- Draft business reports, minutes, and official communications in both English and Chinese.\n- Oversee day-to-day office administration, facilities management, vendor coordination, and office operations.\n- Coordinate company events, management meetings, and special projects as required.\n- Maintain effective relationships with internal and external stakeholders and act as a key point of contact for corporate matters.\n- Handle confidential information with professionalism and discretion.\n- Support process improvements and ensure smooth delivery of corporate services across the organization.\n- Undertake ad hoc assignments and projects as assigned by management.\n\nThe Successful Candidate\n\n- Bachelor's degree in Law, Legal Studies, Business Administration, Corporate Governance, or a related discipline.\n- Minimum 5 years of relevant experience in paralegal and legal administration\n- Strong understanding of legal documentation, corporate governance, and compliance processes.\n- Excellent command of written and spoken English is essential.\n- Strong written Chinese skills with the ability to draft formal business correspondence and reports.\n- Highly proficient in Microsoft Office applications including Word, Excel, and PowerPoint.\n- Detail-minded, resourceful, and able to work independently in a fast-paced environment.\n- Excellent organizational, communication, and stakeholder management skills.\n- Candidate with less experience would be considered as Assistant Manager.\n\nClick \"Apply Now\" to apply for this position or call Kobe Lo at +852 3180 4948 for a confidential discussion. All information collected will be kept in strict confidence and will be used for recruitment purpose only.",
       "stillListed": false
-    },
-    {
-      "id": "linkedin:4497629592",
-      "source": "linkedin",
-      "tracks": [
-        "paralegal"
-      ],
-      "title": "Paralegal",
-      "company": "Kennedys",
-      "location": "Quarry Bay, Hong Kong SAR",
-      "salary": null,
-      "postedAt": "2026-12-02",
-      "firstSeenAt": "2026-12-02T18:30:42.564Z",
-      "url": "https://hk.linkedin.com/jobs/view/paralegal-at-kennedys-4497629592",
-      "excerpt": "ROLE Kennedys is looking for a Paralegal to join our Liability Defence Team in Hong Kong. This is an exciting opportunity to join a growing, dynamic and global law firm. TEAM The Kennedys office in Hong Kong was established in 2000 and has now grown to 11 partners and over 30 lawyers, many of whom a…",
-      "description": "ROLE\n\nKennedys is looking for a Paralegal to join our Liability Defence Team in Hong Kong. This is an exciting opportunity to join a growing, dynamic and global law firm.\n\nTEAM\n\nThe Kennedys office in Hong Kong was established in 2000 and has now grown to 11 partners and over 30 lawyers, many of whom are multi-lingual. As one of the leading international firms in Hong Kong, our core practice areas include insurance and reinsurance, corporate insurance, corporate and commercial, litigation and dispute resolution, financial services and corporate regulatory and compliance, information technology, cyber and data privacy, healthcare including medical negligence, and casualty.\n\nKennedys dedicated Liability Defence Team is consistently recognised as amongst the best in Hong Kong. We handle a wide range of claims from minor slip and fall casualty accidents to high-profile complex catastrophic accidents, as well as motor and property damage claims. Our clients include some of the largest insurers in the world and major employers in Hong Kong.\n\nWORK\n\n- Providing support to the team in handling liability claims and Court proceedings including employees' compensation, public liability, motor and property damage.\n- Assisting the team in handling complex cases involving catastrophic injuries, causation issues and novel duty of care arguments.\n- Drafting Court documents and correspondences with various parties.\n\nRequired Experience\n\n- A Diploma in Legal Studies or a law degree.\n- At least 3 years' experience in personal injury and employees' compensation claims (preferably for defendants), able to work independently with minimal supervision.\n- Experienced in procedural rules and insurance matters and have the ability to manage fast-moving complex cases.\n- Excellent command of English and Chinese (spoken and written) and strong interpersonal skills.\n- Adept at working within a team in a high paced environment.\n\nPlease let us know if you require any additional support or adjustments to be made in order to submit your application to Kennedys.",
-      "stillListed": true
     },
     {
       "id": "linkedin:4496711042",
