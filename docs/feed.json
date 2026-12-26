@@ -1,6 +1,6 @@
 {
   "meta": {
-    "ranAt": "2026-12-25T03:23:28.649Z",
+    "ranAt": "2026-12-26T03:23:20.484Z",
     "complete": false,
     "sources": {
       "jobsdb": "failed: https://hk.jobsdb.com/api/jobsearch/v5/search?siteKey=HK-Main&keywords=trainee+solicitor&pageSize=100&page=1 返回 HTTP 403 Forbidden",
